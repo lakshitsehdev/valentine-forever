@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffe3ec" />
+  <title>A Little Forever 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span>♡</span><span>✦</span><span>♡</span><span>✧</span><span>♡</span></div>
+  <main class="scene">
+    <section class="intro" id="intro">
+      <div class="eyebrow">A tiny surprise, made with love</div>
+      <div class="envelope-wrap" id="envelope-container" role="button" tabindex="0" aria-label="Open your love letter">
+        <div class="sparkle s1">✦</div><div class="sparkle s2">♡</div>
+        <img src="envelope.png" alt="A little love letter" id="envelope">
+      </div>
+      <h1>Someone has a little something for you…</h1>
+      <p class="sub">Tap the letter. I made this just for you. 💌</p>
+      <button class="open-btn" id="open-letter">Open my letter <span>♡</span></button>
+      <div class="tiny-note">psst… headphones recommended, heart wide open</div>
+    </section>
+
+    <section class="letter-screen hidden" id="letter-container" aria-live="polite">
+      <article class="letter-card" id="letter-card">
+        <div class="card-top"><span>TO MY FAVOURITE PERSON</span><span>♡ 01 / ∞</span></div>
+        <div class="mini-hearts">♡　✦　♡</div>
+        <p class="hello">Hey babyyy,</p>
+        <h2>I love you babyyy <span>💖💗💕</span></h2>
+        <p class="question">Will you be mine <em>forever</em>?? ❤️</p>
+        <img src="cat_heart.gif" class="cat" id="letter-cat" alt="A cute cat holding a heart">
+        <p class="prompt">Choose carefully… although my heart already picked you. 🥹</p>
+        <div class="buttons" id="letter-buttons">
+          <button class="choice yes-btn" id="yes-btn">YES, FOREVER! 💗</button>
+          <button class="choice no-btn" id="no-btn">No 🙈</button>
+        </div>
+        <p class="footnote">P.S. The “No” button is a little shy.</p>
+      </article>
+    </section>
+
+    <section class="celebration hidden" id="celebration">
+      <div class="celebrate-badge">THE BEST ANSWER EVER ✨</div>
+      <div class="big-heart">💗</div>
+      <h2>YOU + ME = ALWAYS</h2>
+      <p class="love-line">YAYYYYY, babyyy!! I love you more than all the stars. 💖</p>
+      <p class="forever-copy">Here's my little promise: to keep choosing you, making you smile, being silly with you, and finding new reasons to fall for you — again and again. ❤️</p>
+      <div class="promise-card">
+        <span class="promise-label">OUR LITTLE FOREVER</span>
+        <strong>Every love story is special.</strong>
+        <strong>But ours is my favourite. 🥹</strong>
+        <span class="signature">With all my heart, always ♡</span>
+      </div>
+      <button class="replay-btn" id="replay">Read it again ↻</button>
+      <p class="bottom-note">This moment deserves to be remembered. 💌</p>
+    </section>
+  </main>
+  <div id="heart-layer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
